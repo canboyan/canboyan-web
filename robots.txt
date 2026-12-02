@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://canboyan.com/sitemap.xml
